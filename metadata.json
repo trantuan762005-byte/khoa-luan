@@ -1,0 +1,6 @@
+{
+  "name": "SalesInsight",
+  "description": "Retail Sales Analytics & Forecasting Platform — Architecture, Data Management, Analytics, and Time Series Forecasting.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
